@@ -1,1 +1,1 @@
-ImageBed123ImageBed.
+ImageBed.
