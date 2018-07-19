@@ -19,6 +19,7 @@ def push():
     repo = Repo(PATH)
     git = repo.git
     for file in find_new(PATH):
+        print(file)
         git.add('.') # git add exist
     git.commit('-m', 'update')
 
